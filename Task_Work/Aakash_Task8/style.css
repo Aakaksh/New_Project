@@ -1,0 +1,334 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #53616b;
+    background: #ffffff;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    min-height: 75px;
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    background: #ffffff;
+    z-index: 10;
+}
+
+.logo {
+    color: #45545e;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.username {
+    padding: 12px 18px;
+    color: #079fe5;
+    background: #e8f7ff;
+    border-radius: 15px;
+}
+
+/* Hamburger Menu */
+.menu-container {
+    position: relative;
+}
+
+.menu-button {
+    width: 35px;
+    height: 35px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.menu-button span {
+    width: 18px;
+    height: 2px;
+    background: #45545e;
+    display: block;
+    border-radius: 2px;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+    display: none;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 240px;
+    min-height: 100vh;
+    background: #000000;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    z-index: 100;
+}
+
+.mobile-menu a {
+    color: #ffffff;
+    font-size: 17px;
+    text-decoration: none;
+}
+
+.mobile-menu a:hover {
+    color: #16a9ed;
+}
+
+/* CSS-only menu visibility */
+.menu-container:focus-within .mobile-menu {
+    display: flex;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 650px;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    color: #53616b;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 span {
+    color: #079fe5;
+}
+
+.hero-content p {
+    color: #999999;
+    line-height: 1.7;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.book-button {
+    display: inline-block;
+    padding: 20px 35px;
+    background: linear-gradient(90deg, #00a8f0, #35b7ed);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.book-button:hover {
+    background: #078acb;
+    transform: translateY(-2px);
+}
+
+/* Washing Machine Illustration */
+.hero-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-width: 250px;
+}
+
+.washing-machine {
+    position: relative;
+    width: 220px;
+    height: 280px;
+    margin-top: 40px;
+}
+
+.machine {
+    position: absolute;
+    bottom: 0;
+    width: 210px;
+    height: 230px;
+    background: linear-gradient(90deg, #087ac5, #22a4ed);
+    border-radius: 12px;
+    box-shadow: 4px 6px 10px #cccccc;
+}
+
+.machine-top {
+    height: 60px;
+    background: #eeeeee;
+    border-radius: 10px 10px 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.machine-top span {
+    width: 17px;
+    height: 17px;
+    background: #e5c900;
+    border-radius: 50%;
+}
+
+.machine-door {
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background: #eeeeee;
+    border-radius: 50%;
+    top: 75px;
+    left: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 8px solid #dddddd;
+}
+
+.machine-door div {
+    width: 85px;
+    height: 85px;
+    background: radial-gradient(circle, #45a9ed, #064eaa);
+    border-radius: 50%;
+}
+
+.machine-button {
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background: #e5c900;
+    border-radius: 50%;
+    right: 12px;
+    top: 75px;
+}
+
+.detergent {
+    position: absolute;
+    width: 90px;
+    height: 18px;
+    background: #e8edf1;
+    top: 10px;
+    left: 65px;
+    border-top: 12px solid #159de0;
+    z-index: 2;
+}
+
+.bucket {
+    position: absolute;
+    width: 75px;
+    height: 75px;
+    bottom: -5px;
+    left: -25px;
+    background: #e5c900;
+    clip-path: polygon(0 0, 100% 0, 85% 100%, 15% 100%);
+    z-index: 3;
+}
+
+.cloth {
+    position: absolute;
+    width: 40px;
+    height: 55px;
+    bottom: 30px;
+    left: 35px;
+    background: #21d63d;
+    border-radius: 5px;
+    z-index: 4;
+}
+
+/* Other Sections */
+.services,
+.about,
+.contact {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.services h2,
+.about h2,
+.contact h2 {
+    color: #079fe5;
+    margin-bottom: 15px;
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .username {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    .menu-button {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px 25px;
+        gap: 30px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .book-button {
+        padding: 18px 25px;
+        font-size: 14px;
+    }
+
+    .hero-image {
+        width: 100%;
+        min-width: unset;
+        padding: 10px 0 30px;
+    }
+
+    .washing-machine {
+        transform: scale(0.95);
+    }
+}
+
+/* Desktop */
+@media screen and (min-width: 769px) {
+    .mobile-menu {
+        display: none !important;
+    }
+}
